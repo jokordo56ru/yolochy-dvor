@@ -1,0 +1,18 @@
+# исходники пользователя и рабочие материалы
+uploads/
+REVIEW.md
+GRAPHICS.md
+compare_before_after.png
+star_before_after.png
+minigames_preview.png
+preview_scene.png
+
+# временные файлы
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+node_modules/
+
+# исходные ассеты: в игре всё закодировано в index.html
+assets/
